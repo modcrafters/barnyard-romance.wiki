@@ -22,7 +22,7 @@ Bigger animals give more:
 - **Leather, rabbit hide and wool:** vanilla's amount, scaled by size.
 - **Milk:** L and XL can be milked twice a day, S and M once.
 - **Eggs:** an L or XL hen lays one more a day.
-- **Wolves** bite and last by their size. The smallest female bites for 1 and has half a vanilla wolf's health. The largest male bites for 8 and has half again as much health.
+- **Wolves** bite and last by their size. The smallest female bites for 1 and has half a vanilla wolf's health. The largest male bites for 8 and has half again as much health. Halfway between is a vanilla wolf, and the damage they take is unchanged.
 
 Males give a quarter more meat, hide and wool than females, and old animals a quarter less.
 

@@ -42,9 +42,11 @@ A bucket is 1000 ml. Craft a pail with a stick above a V of planks, copper ingot
 - A container **with milk** pours into the pail, as much as fits, and keeps the rest.
 - To top up a container that already holds some milk, hold it and put the other one in the slot.
 - A bucket needs a whole 1000 ml, and a stack goes in one at a time.
-- **Pour out** empties the whole pail on the spot, with no confirmation.
+- **Pour out** empties the whole pail on the spot, with no confirmation, and the milk is gone.
+- In creative mode the pail gains or loses the milk, but the container stays as it was.
+- Closing the window gives back what's in the slot.
 
-**Pipes and tanks** from other mods can fill and drain a pail too. A millilitre is a millibucket.
+**Pipes and tanks** from other mods can fill and drain a pail too. They can fill it only with a milk it takes, never with a second one, and drain whatever it holds. A millilitre is a millibucket.
 
 ## Using milk
 

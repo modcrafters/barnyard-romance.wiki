@@ -31,6 +31,7 @@ None of them work with it on 1.12.2 yet. On 1.20.1 they're tested with Untitled 
 - **Birds** lay in a [Nesting Box](Eggs-and-Nesting-Boxes) like chickens. The mods' own egg timers, breeding foods and thrown-egg hatching give way to Barnyard Romance's.
 - **Cattle** (moobloom, water buffalo, wooly cow, yak) give [milk](Milk-and-Pails), fight and eat from a Manger. Wooly cows and yaks are sheared by the usual rules.
 - **Wooly bulls** wear bigger Highland horns. Most wooly cows have none, and one in four has a pair of small nubs.
+- **Switched off** by a pack, any of these animals gets its own mod's behaviour back.
 
 ## Naturalist
 
@@ -44,7 +45,7 @@ Four of [Naturalist's](https://modrinth.com/mod/naturalist) creatures count as l
 
 - Ducks and ostriches tame through familiarity, like wolves and cats, instead of Naturalist's chance when feeding their young.
 - Food doesn't breed ducks or turkeys. You need a Nesting Box and a male nearby.
-- Ducks lay duck eggs and turkeys lay ordinary eggs. A thrown duck egg doesn't hatch.
+- Ducks lay duck eggs and turkeys lay ordinary eggs. A thrown duck egg doesn't hatch, unless a pack switches ducks off, which brings Naturalist's hatching back.
 - Its other creatures, deer included, are left alone.
 
 On Minecraft 1.20.1, use Naturalist 2.0.8 or newer: 2.0.7 crashes the game at start. 2.0.9 also fixes joining a server, and is the version tested there.

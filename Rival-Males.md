@@ -15,7 +15,7 @@ When a female falls in love, she's matched with a grown, familiar male of her ki
 
 A male who has eaten neither yesterday nor today can still mate on what he has left, but each mating also costs him a heart, or half a heart per egg. He won't if it would leave him with less than half a heart: nobody kills himself for love.
 
-**Stud Mash** gives a grown, familiar male back half his Vigour, up to 100%. It isn't a meal: it doesn't count as feeding him and doesn't heal him.
+**Stud Mash** gives a grown, familiar male back half his Vigour, up to 100%. It isn't a meal: it doesn't count as feeding him and doesn't heal him. It skips the once-a-day rule.
 
 ## Fights
 
