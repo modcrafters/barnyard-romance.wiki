@@ -6,6 +6,8 @@ Craft a **Herd Book** from a book and a wheat.
 - **Use it in the air** to read it: a live list of your herd, from anywhere, with feeding, pregnancy, milk, eggs and family at a glance.
 - **Use it on an animal that's already in it** to open that animal's page.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/herd_book.png" alt="The herd book's list of cows" width="362"> <img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/herd_book_page.png" alt="Daisy's page in the herd book" width="362">
+
 Newborns join their mother's books by themselves.
 
 The book also remembers animals that are gone: killed by a rival, or run away. An animal whose species [isn't tracked any more](Supported-Animals) stays in with its name and family, but its page says "Not tracked". Its record comes back when the species is switched on again.

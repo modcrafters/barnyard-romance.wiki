@@ -2,6 +2,8 @@
 
 These are for the newest versions. [1.12.2 swaps a few ingredients](Version-Differences#1122-differences). JEI and the recipe book show them in the game too.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/creative_tab.png" alt="The mod's creative tab, with all its items" width="395">
+
 ## Blocks
 
 | Block | Pattern | Ingredients |

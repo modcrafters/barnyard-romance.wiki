@@ -2,6 +2,10 @@
 
 Chickens lay eggs instead of breeding. Seeds feed them and win familiarity, but never put them in love. Other mods' [ducks, geese and turkeys](Supported-Animals) work the same way.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/rooster_and_hen.jpg" alt="A rooster with a red comb beside a smaller hen" width="600">
+
+*A rooster and a hen.*
+
 ## Laying
 
 Each day an adult hen lays:
@@ -29,6 +33,10 @@ An egg is fertilized only if it's laid **in a box** and the rooster has the [Vig
 ## The Nesting Box
 
 Planks in a U with wheat in the middle ([recipe](Recipes#blocks)). Right-click it to see its sixteen nests: a fertilized egg has a nest to itself with its countdown underneath, plain eggs pile up to 16, and a sitting hen's nest is marked.
+
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/nesting_box.jpg" alt="A hen sitting in a nesting box, with a rooster, a hen and a chick beside it">
+
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/nesting_box_window.png" alt="The nesting box window, with countdowns under three fertilized eggs" width="361">
 
 - You can take any egg out and put fertilized eggs back, but only hens add plain eggs.
 - Hoppers underneath take plain eggs only, so your chicks are safe.

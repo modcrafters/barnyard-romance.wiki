@@ -2,6 +2,8 @@
 
 When a female falls in love, she's matched with a grown, familiar male of her kind within 16 blocks who can walk to her. Only that male is put in love, quietly, with no hearts. If there are several, they may fight for her, to the death.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/rivals.jpg" alt="Two bulls butting heads">
+
 ## Vigour
 
 **Vigour** is a male's mating energy. It shows on his card while you sneak, in the herd book and in Jade.

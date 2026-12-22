@@ -2,6 +2,10 @@
 
 Five blocks feed your animals when you can't:
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/feeding_blocks.jpg" alt="A Bird Feeder, Trough, Feeder, Manger and Pet Bowl, all full">
+
+*Bird Feeder, Trough, Feeder, Manger and Pet Bowl.*
+
 | Block | Feeds |
 | --- | --- |
 | **Bird Feeder** | Chickens and parrots, and other mods' ducks, geese and turkeys |
@@ -18,9 +22,13 @@ Put in any ordinary food one of its animals eats, by hand, from a hopper or from
 
 **One item is one animal's meal.** The food you see rises and falls through four levels, and full means two days' food for its herd. A comparator reads it like a chest.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/manger_window.png" alt="A Manger window: enough for 9 days, 4 animals" width="361">
+
 ## Who eats
 
 A block's herd is the **familiar** animals of its kinds within 16 blocks that can walk to it. Each morning from sunrise they come over a few at a time, eat one item each, and wander off to make room. A pet told to sit within two blocks of its bowl eats where it sits.
+
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/feeding_time.jpg" alt="Animals at their feeding blocks">
 
 A meal from a block is the animal's meal for the day. It heals, keeps hunger away, and keeps milk, eggs and Vigour coming. But it **never wins familiarity or puts an animal in love**. That takes your hand.
 

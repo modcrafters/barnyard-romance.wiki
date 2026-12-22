@@ -36,6 +36,8 @@ A bucket is 1000 ml. Craft a pail with a stick above a V of planks, copper ingot
 
 **The pail's window:** use a pail in the air to open it. Its one slot takes any fluid container, such as a bucket, another pail or another mod's tank item.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/pail_window.png" alt="The window of an Iron Pail holding 3000 ml of goat milk" width="361">
+
 - An **empty** container fills from the pail, as much as it takes.
 - A container **with milk** pours into the pail, as much as fits, and keeps the rest.
 - To top up a container that already holds some milk, hold it and put the other one in the slot.

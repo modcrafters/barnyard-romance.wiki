@@ -10,6 +10,10 @@ Each animal eats once a day, and the day turns over at midnight. A hurt animal w
 
 **Sneak while looking at an animal** to see its stats on a card: sex, size, familiarity, hunger and more. With [Jade](https://modrinth.com/mod/jade) installed they show in Jade's tooltip instead.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/hover_card.png" alt="The short card above a cow" width="330"> <img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/stat_card.png" alt="The full card, while sneaking" width="359">
+
+*Left: looking at a cow. Right: the same, while sneaking.*
+
 ## 2. Introduce them
 
 Once both are familiar, feed the **female** again. She falls in love, and the mod finds her a familiar male within 16 blocks who can walk to her. Feeding a male never puts him in love.

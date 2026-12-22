@@ -2,6 +2,8 @@
 
 A Minecraft mod that gives farm animals a sex, a size and a life. Cows, sheep, pigs, chickens, horses, dogs, cats and the rest of the barnyard court, carry their young, get hungry and get to know you. It's inspired by classic TerraFirmaCraft.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/farmyard.jpg" alt="Cattle, sheep, pigs, chickens, a goat and a horse in front of a barn">
+
 New here? Start with **[Getting Started](Getting-Started)**.
 
 ## Playing

@@ -21,6 +21,10 @@ Without Serene Seasons nothing here happens. Tropical biomes (with its wet and d
 
 **Keep them warm.** A spot is warm near a light: block light of 9 or more, about five blocks from a torch. A lit barn or coop is all it takes.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/chilled.jpg" alt="A sheared sheep and a lamb in the snow under frozen hearts">
+
+*Sheared and born in the cold: both are Chilled.*
+
 ## Chilled
 
 A Chilled animal shows frozen hearts and moves a lot slower. A baby grows more slowly. An adult gives less milk and wool and recovers fertility more slowly.

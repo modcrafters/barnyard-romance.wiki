@@ -4,9 +4,17 @@
 
 Every animal is male or female, for life. You can tell by looking at many of them: rams, bulls and billy goats have horns, while ewes, cows and nanny goats only sometimes have small ones. Roosters have a red comb and big wattles. Horns appear when an animal stops being a baby and grow until it's an adult.
 
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/horns.jpg" alt="A ram, a bull and a billy goat with their horns">
+
+*A ram, a bull and a billy goat.*
+
 ## Sizes
 
 Animals are **S, M, L or XL**, and males are bigger than females. Wild animals are only S or M, so **L and XL come from breeding**.
+
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/sizes.jpg" alt="Four cattle in a row, from smallest to largest">
+
+*From the smallest cow to the largest bull.*
 
 Bigger animals give more:
 
@@ -35,6 +43,10 @@ Both animals must be familiar and grown. Feed the female: only females fall in l
 | Hoglin | 1.25–1.5 | 2–3 |
 
 A Minecraft day is 20 real minutes. Time skipped by sleeping or with `/time add` counts too, even for an animal that was unloaded at the time. Her belly starts to show 40% of the way through.
+
+<img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/pregnant_belly.jpg" alt="Two cows from above, the right one wider" width="560">
+
+*Right: a cow about to give birth.*
 
 **Breeder's Mash** makes a pregnancy go twice as fast for a day. [Birds lay eggs instead](Eggs-and-Nesting-Boxes).
 
