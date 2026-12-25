@@ -39,8 +39,8 @@ Planks in a U with wheat in the middle ([recipe](Recipes#blocks)). Right-click i
 <img src="https://raw.githubusercontent.com/wiki/modcrafters/barnyard-romance/images/nesting_box_window.png" alt="The nesting box window, with countdowns under three fertilized eggs" width="361">
 
 - You can take any egg out and put fertilized eggs back, but only hens add plain eggs.
-- Hoppers underneath take plain eggs only, so your chicks are safe.
-- Breaking the box drops all its eggs, including the ones a sitting hen was about to leave, and lets her out.
+- Hoppers underneath and other mods' pipes take plain eggs only, so your chicks are safe.
+- Breaking the box drops all its eggs, including the ones a sitting hen was about to leave, and lets her out. If she can't come out, say because her animal's mod is gone, the box drops with her still in it. Place it again to give her another try.
 
 Fertilized eggs in a box never stack, as each remembers its own parents. Wild ones stack to 16. Both count as eggs in recipes.
 

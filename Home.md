@@ -44,7 +44,7 @@ New here? Start with **[Getting Started](Getting-Started)**.
 | **1.20.1** | Forge 47.1+ (also NeoForge 1.20.1) |
 | **1.12.2** | Forge 14.23.5 |
 
-The pages describe the newest versions. [Version Differences](Version-Differences) says what's different on the older ones. Seasons and the 1.12.2 version are new in 0.0.8-beta.
+The pages describe the newest versions. [Version Differences](Version-Differences) says what's different on the older ones. Seasons and the 1.12.2 version are new in 0.0.9, after a first try in 0.0.8-beta.
 
 ## Links
 

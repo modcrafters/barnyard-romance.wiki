@@ -1,6 +1,6 @@
 # Species Settings
 
-Most settings can be changed for one animal at a time, in the `species` block of `config/barnyard_romance.json`. Changes need a restart. Anything you leave out keeps its usual value.
+Most settings can be changed for one animal at a time, in the `species` block of `config/barnyard_romance.json`. Changes need a restart. Anything you leave out, or set to `null`, keeps its usual value.
 
 ```json
 {

@@ -1,6 +1,6 @@
 # Seasons
 
-*New in 0.0.8-beta.*
+*New in 0.0.9, after a first try in 0.0.8-beta.*
 
 With [Serene Seasons](https://modrinth.com/mod/serene-seasons) installed, animals feel the year. Seasons nudge the farm, never stop it: every winter rule is a chance, or something you can prevent or cure.
 

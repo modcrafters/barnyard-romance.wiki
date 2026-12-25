@@ -10,7 +10,7 @@ These are for the newest versions. [1.12.2 swaps a few ingredients](Version-Diff
 | --- | --- | --- |
 | **Nesting Box** | `P _ P`<br>`P W P`<br>`P P P` | P: any planks<br>W: wheat |
 | **Bird Feeder** | `_ S _`<br>`_ W _`<br>`P P P` | S: stick<br>W: any seeds<br>P: any planks |
-| **Trough** | `S _ S`<br>`S S S` | S: any wooden slab |
+| **Trough** | `S W S`<br>`S S S` | S: any wooden slab<br>W: wheat |
 | **Feeder** | `P _ P`<br>`P H P`<br>`P P P` | P: any planks<br>H: hay bale |
 | **Manger** | `S S S`<br>`S H S`<br>`P S P` | S: stick<br>H: hay bale<br>P: any planks |
 | **Pet Bowl** | `B _ B`<br>`B B B` | B: brick (the item) |

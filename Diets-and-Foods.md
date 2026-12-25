@@ -73,4 +73,4 @@ For an animal and an item, the first match decides:
 
 ## Sorting out a modpack's foods
 
-`/barnyard foods scan`, for operators, reads every recipe on the server, works out which foods have meat, fish and the other things diets ask about in them, and writes the missing tags as a data pack. Look it over, copy the `barnyard_romance_scan` folder from `barnyard_romance/scan` in the game or server folder into your world's `datapacks`, and run `/reload`.
+`/barnyard foods scan`, for operators, reads every recipe on the server, works out which foods have meat, fish and the other things diets ask about in them, and writes the missing tags as a data pack. Look it over, copy the `barnyard_romance_scan` folder from `barnyard_romance/scan` in the game or server folder into your world's `datapacks`, and run `/reload`. A new scan clears the tags the last one wrote and leaves anything else you've put in the pack.
